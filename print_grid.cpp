@@ -2,8 +2,9 @@
 #include <print>
 
 int main() {
-	std::println("Your FLeet");
-	std::println("  0 1 2 3 4 5 6 7 8 9 10");
+	std::cout << "Your FLeet";
+	std::println("");
+	std::println("0 1 2 3 4 5 6 7 8 9 10");
 	std::println("A");
 	std::println("B");
 	std::println("C");
@@ -14,8 +15,9 @@ int main() {
 	std::println("H");
 	std::println("I");
 	std::println("J");
-	std::println("Ememy Waters");
-	std::println("  0 1 2 3 4 5 6 7 8 9 10");
+	std::cout << "Ememy Waters";
+	std::println("");
+	std::println("0 1 2 3 4 5 6 7 8 9 10");
 	std::println("A");
 	std::println("B");
 	std::println("C");
